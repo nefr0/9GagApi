@@ -26,3 +26,9 @@ endpoints
 > if an invalid category is entered you will get a 408 request timed out error : [Usage](http://107.170.184.51:9000/image/wzcvzxcvzxctf/aojNVxm,aVX302d,abbM2BB)
 
 * /comment/id - Get Comments for image ID : [Usage](http://107.170.184.51:9000/comment/a4LYVY6)
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+Licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License).
